@@ -155,7 +155,7 @@ Machine learning · deep learning · GenAI and agents · image processing · eXp
 ---
 
 <!-- QUOTE:START -->
-> *"What gets measured gets managed."*
+> *"Going to bed at night saying we've done something wonderful — that's what matters to me."*
 >
-> — **Peter Drucker**
+> — **Steve Jobs**
 <!-- QUOTE:END -->
