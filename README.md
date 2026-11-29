@@ -155,7 +155,7 @@ Machine learning · deep learning · GenAI and agents · image processing · eXp
 ---
 
 <!-- QUOTE:START -->
-> *"Learn to work harder on yourself than you do on your job."*
+> *"The few who do are the envy of the many who only watch."*
 >
 > — **Jim Rohn**
 <!-- QUOTE:END -->
