@@ -155,7 +155,7 @@ Machine learning · deep learning · GenAI and agents · image processing · eXp
 ---
 
 <!-- QUOTE:START -->
-> *"Days are expensive. When you spend a day, you have one less day to spend. So make sure you spend each one wisely."*
+> *"Formal education will make you a living; self-education will make you a fortune."*
 >
 > — **Jim Rohn**
 <!-- QUOTE:END -->
