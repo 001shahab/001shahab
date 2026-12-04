@@ -155,7 +155,7 @@ Machine learning · deep learning · GenAI and agents · image processing · eXp
 ---
 
 <!-- QUOTE:START -->
-> *"Your work is going to fill a large part of your life, and the only way to be truly satisfied is to do what you believe is great work."*
+> *"Your time is limited, so don't waste it living someone else's life."*
 >
 > — **Steve Jobs**
 <!-- QUOTE:END -->
