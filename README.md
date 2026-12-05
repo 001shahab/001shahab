@@ -155,7 +155,7 @@ Machine learning · deep learning · GenAI and agents · image processing · eXp
 ---
 
 <!-- QUOTE:START -->
-> *"Deciding what not to do is as important as deciding what to do."*
+> *"The best way to predict the future is to invent it."*
 >
-> — **Steve Jobs**
+> — **Alan Kay**
 <!-- QUOTE:END -->
