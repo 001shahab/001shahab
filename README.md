@@ -155,7 +155,7 @@ Machine learning · deep learning · GenAI and agents · image processing · eXp
 ---
 
 <!-- QUOTE:START -->
-> *"Happiness is not something you postpone for the future; it is something you design for the present."*
+> *"Nothing in life is to be feared, it is only to be understood."*
 >
-> — **Jim Rohn**
+> — **Marie Curie**
 <!-- QUOTE:END -->
