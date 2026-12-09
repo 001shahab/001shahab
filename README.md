@@ -155,7 +155,7 @@ Machine learning · deep learning · GenAI and agents · image processing · eXp
 ---
 
 <!-- QUOTE:START -->
-> *"The first principle is that you must not fool yourself — and you are the easiest person to fool."*
+> *"Going to bed at night saying we've done something wonderful — that's what matters to me."*
 >
-> — **Richard Feynman**
+> — **Steve Jobs**
 <!-- QUOTE:END -->
