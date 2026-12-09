@@ -155,7 +155,7 @@ Machine learning · deep learning · GenAI and agents · image processing · eXp
 ---
 
 <!-- QUOTE:START -->
-> *"Nothing in life is to be feared, it is only to be understood."*
+> *"The first principle is that you must not fool yourself — and you are the easiest person to fool."*
 >
-> — **Marie Curie**
+> — **Richard Feynman**
 <!-- QUOTE:END -->
