@@ -155,7 +155,7 @@ Machine learning · deep learning · GenAI and agents · image processing · eXp
 ---
 
 <!-- QUOTE:START -->
-> *"Happiness is not something you postpone for the future; it is something you design for the present."*
+> *"The few who do are the envy of the many who only watch."*
 >
 > — **Jim Rohn**
 <!-- QUOTE:END -->
