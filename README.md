@@ -155,7 +155,7 @@ Machine learning · deep learning · GenAI and agents · image processing · eXp
 ---
 
 <!-- QUOTE:START -->
-> *"What gets measured gets managed."*
+> *"Success is nothing more than a few simple disciplines, practiced every day."*
 >
-> — **Peter Drucker**
+> — **Jim Rohn**
 <!-- QUOTE:END -->
