@@ -155,7 +155,7 @@ Machine learning · deep learning · GenAI and agents · image processing · eXp
 ---
 
 <!-- QUOTE:START -->
-> *"Don't wish it were easier, wish you were better."*
+> *"Success is doing ordinary things extraordinarily well."*
 >
 > — **Jim Rohn**
 <!-- QUOTE:END -->
