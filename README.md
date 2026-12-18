@@ -119,7 +119,7 @@ Every paper below has a repository you can actually run.
 
 <p align="center">
 🧠 Frontier research · 🛰️ Autonomy &amp; aerospace · 🤖 Agentic systems · 🩺 Healthcare<br/>
-🐾 Veterinary AI · 👁️ Vision &amp; media · 🔐 Private AI · 📚 Knowledge · 🧑‍💼 Talent AI · 🛠️ Builder tools
+👁️ Vision &amp; media · 🔐 Private AI · 📚 Knowledge · 🧑‍💼 Talent AI · 🛠️ Builder tools
 </p>
 
 ### 🧠 Frontier research
@@ -170,15 +170,6 @@ Every paper below has a repository you can actually run.
 | **Mammography ensemble** | Four deep networks voting on breast-cancer classification from DICOM, JPEG or PNG |
 | **Clinical operations** | Discharge-letter generation, Medicaid administration automation, and contract-labour rate intelligence anchored to the GSA per diem schedule |
 | **Reversible anonymisation** | A no-LLM service that swaps PII, PHI and PFI for realistic dummy data — and swaps it back |
-
-### 🐾 Veterinary & animal AI
-
-| | |
-| --- | --- |
-| **SnootScan** | Answers "who is this animal, and how well does it look?" — with a discharge assistant built on top |
-| **Animal Emotion AI** | Several vision models and species-specific behavioural frameworks, combined into one assessment of welfare and emotional state |
-| **Cardiac anomaly detection** | A Transformer autoencoder that flags anomalies in heart audio, with explainable diagnostics and 3D signal views |
-| **Dog face recognition** | ConvNeXt V2 telling individual dogs apart across 1,174 identities |
 
 ### 👁️ Vision & media
 
