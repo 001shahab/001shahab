@@ -155,7 +155,7 @@ Machine learning · deep learning · GenAI and agents · image processing · eXp
 ---
 
 <!-- QUOTE:START -->
-> *"I have not failed. I've just found 10,000 ways that won't work."*
+> *"Great things in business are never done by one person. They're done by a team of people."*
 >
-> — **Thomas Edison**
+> — **Steve Jobs**
 <!-- QUOTE:END -->
