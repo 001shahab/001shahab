@@ -112,6 +112,121 @@ Every paper below has a repository you can actually run.
 | HACL-TLM — hierarchical attention-compressed learning for ~30M-parameter language models | [HACL-TLM](https://github.com/001shahab/HACL-TLM) |
 | Landauer's limit and the energy cost of thought — thermodynamic bounds on learning | [bce-theory](https://github.com/001shahab/bce-theory) |
 
+## 🔒 Behind the curtain
+
+<p align="center"><b>50 repositories are public. 279 are not.</b><br/>
+<sub>Research ahead of publication, products in the making, and systems built for industry.<br/>The code stays private — this is what it does.</sub></p>
+
+<p align="center">
+🧠 Frontier research · 🛰️ Autonomy &amp; aerospace · 🤖 Agentic systems · 🩺 Healthcare<br/>
+🐾 Veterinary AI · 👁️ Vision &amp; media · 🔐 Private AI · 📚 Knowledge · 🧑‍💼 Talent AI · 🛠️ Builder tools
+</p>
+
+### 🧠 Frontier research
+
+| | |
+| --- | --- |
+| **LLM consciousness markers** | Builds theory-derived indicator modules — a global workspace, recurrence, a higher-order monitor and a self-model — into open-weight LLMs, then measures their functional signatures under a pre-registered, no-report protocol |
+| **Wrong Coordinates** | Tests whether multi-hop failures happen because the intermediate answer is there but in the wrong coordinates: a probe can read it, the model's own next step cannot. Run on MQuAKE and 45,595 TwoHopFact chains |
+| **Frontier Eval Bench** | A contamination-resistant, pre-registered evaluation of frontier LLMs: multi-turn coding against hidden tests, program-verified reasoning with perturbed twins, and the over-refusal "alignment tax" |
+| **Rayleigh Limit** | Asks whether grid detectors such as YOLO have an optical-style resolution limit — a spacing, measured in strides, below which two neighbours can no longer both be seen |
+| **AaroNet · TIDED** | Tiny-object detection in aerial imagery (VisDrone, UAVDT, AI-TOD), with a network topology derived from a scale-stratification theorem |
+| **GEYOLO-AHC** | Graph-enhanced YOLO with adaptive heat conduction, folding graph neural networks into the detector's features |
+| **Recursive Language Models** | An implementation of RLMs that lets an LLM work through arbitrarily long contexts by recursing over them |
+| **SAW interferometry** | Simulates surface acoustic waves in piezoelectric waveguides to localise surface-bound molecules by multi-transducer phase interferometry |
+
+### 🛰️ Autonomy & aerospace
+
+| | |
+| --- | --- |
+| **AV Perception Demonstrator** | One forward camera in; a 30 Hz metric description of the road out — what is there, how far in metres, how fast, time to contact, what is driveable. Six channels feed an evidence ledger, and a risk-adaptive K-of-N gate decides what may be published |
+| **Empyrean** | A photorealistic 3D Earth that fuses live aircraft, vessels, satellites, seismic events, traffic and cameras into one browser console, driven by hand or by voice |
+| **KineComm** | Drones that talk without radio: each encodes data as tiny deliberate deviations in its own flight path, and teammates read them through their cameras |
+| **Swarm communications** | A co-designed physical-layer and cryptographic architecture for jamming- and spoofing-resilient drone-swarm links at 2.4 GHz |
+| **HPM Simulator** | A 110-parameter multi-physics model of high-power-microwave counter-UAS, from transmitter to the voltage induced on an aircraft's wiring — reproducing [arXiv:2602.08477](https://arxiv.org/abs/2602.08477) |
+| **Edge trackers** | Detection, tracking and lock-on on a Raspberry Pi 5 and a Pi Zero 2 W: tap-to-track targets, follow-and-film riders, and GPS-denied navigation in under 100 ms a frame |
+| **SkyTrack Viz** | Turns a monocular drone or handheld video — or a live RTSP stream — into a synchronised ground-station dashboard |
+
+### 🤖 Agentic systems
+
+| | |
+| --- | --- |
+| **Vireo** | Run a company staffed by AI agents from one calm dashboard. Set the size, the leaders and the roles; Vireo proposes the hires, holds meetings you can join by voice, and shows every task, message and dollar live |
+| **Countersign** | A finance work desk for the CFO office. It does the first pass, checks its own numbers, decides in code which lines may finish alone, and hands the rest to a person who corrects and countersigns |
+| **Procurement Office** | An agent-run source-to-pay department for Nordic organisations, with company-register checks, EU and UN sanctions screening, and two-person adjudication of near misses |
+| **Batch Deviation Investigator** | A multi-agent copilot for pharmaceutical manufacturing: ask why a line went wrong, and agents search batch data, maintenance logs and SOPs, show their evidence and draft the deviation report |
+| **Local Agent** | Reads invoices and purchase orders in any format, matches them line by line, and builds a knowledge graph of what connects to what |
+| **Lead-generation swarm** | Specialised agents under a central orchestrator that find, qualify and enrich B2B leads in real time |
+| **Demand & delivery optimiser** | Reconstructs true demand from tank telemetry and plans the deliveries around it |
+
+### 🩺 Healthcare & life sciences
+
+| | |
+| --- | --- |
+| **Eir** | From chart to code. Reads a discharge note and returns the ICD-10-CM diagnoses, ICD-10-PCS procedures and MS-DRG — every code tied to the words it rests on, found live on a 3D map of the code books |
+| **FHIR pipelines** | Ingest clinical records from Word, PDF, Excel and JSON, code them to SNOMED-CT, LOINC and ICD, and publish FHIR R4 into a HAPI FHIR server |
+| **Medical-coding RAG** | ICD-10-GM retrieval over German clinical documents, and graph RAG on FalkorDB |
+| **Handwriting fusion** | Several OCR models fused and cross-verified to read handwritten medical documents in five languages |
+| **Mammography ensemble** | Four deep networks voting on breast-cancer classification from DICOM, JPEG or PNG |
+| **Clinical operations** | Discharge-letter generation, Medicaid administration automation, and contract-labour rate intelligence anchored to the GSA per diem schedule |
+| **Reversible anonymisation** | A no-LLM service that swaps PII, PHI and PFI for realistic dummy data — and swaps it back |
+
+### 🐾 Veterinary & animal AI
+
+| | |
+| --- | --- |
+| **SnootScan** | Answers "who is this animal, and how well does it look?" — with a discharge assistant built on top |
+| **Animal Emotion AI** | Several vision models and species-specific behavioural frameworks, combined into one assessment of welfare and emotional state |
+| **Cardiac anomaly detection** | A Transformer autoencoder that flags anomalies in heart audio, with explainable diagnostics and 3D signal views |
+| **Dog face recognition** | ConvNeXt V2 telling individual dogs apart across 1,174 identities |
+
+### 👁️ Vision & media
+
+| | |
+| --- | --- |
+| **Plumb** | Film a lift. Plumb finds the body and the bar, counts and measures every rep, checks its own numbers, scores the set and writes a review that quotes only what it measured |
+| **Reel** | Brings old black-and-white film back to life — restored, coloured scene by scene and sharpened, entirely on your own machine |
+| **Template Matcher** | Zero-shot symbol matching: draw a box around one symbol on an engineering or site plan, and every other copy is found |
+| **RGB ↔ NoIR toolkit** | Closes the domain gap so models trained on ordinary RGB keep working on NoIR cameras |
+| **Fall & pose detection** | SDES-YOLO fall detection and a real-time pose dashboard |
+| **YOLO26 on SageMaker** | A production training pipeline for Ultralytics YOLO26 on AWS GPU jobs |
+| **Draw Anything** | Kimi K3 rewrites an idea into a rich prompt, and Qwen-Image paints it in high resolution |
+
+### 🔐 Private & local AI
+
+| | |
+| --- | --- |
+| **ORBIT** | A complete offline AI product — document understanding, image analysis and chat on Ollama and Qwen 3 VL — shipped with its own installer, licence server and documentation |
+| **Local Omni Lab** | Chat, compare, ensemble, voice and vision with local multimodal models on Apple Silicon. Nothing leaves the machine |
+| **Code & Container Obfuscator** | Obfuscates a Python project, a single file or a whole Docker image before it is handed over |
+| **Meta Edit** | Reveals and edits a file's embedded metadata without changing a byte of its content |
+
+### 📚 Knowledge & documents
+
+| | |
+| --- | --- |
+| **visualizedRAG** | A RAG system that shows its work: your knowledge as a living 3D map, with every answer drawn as it is retrieved |
+| **codeGraph** | A context-aware code-retrieval graph that rebuilds the relationships across a whole repository |
+| **Smart Markdown** | PDF to clean, structured Markdown on Docling, with OCR and table-structure recognition |
+| **Document intelligence** | Multi-model ensembles that classify, extract and validate invoices, shipping papers, licences and certificates |
+| **Context-aware translator** | Translates whole documents while keeping their context intact |
+
+### 🧑‍💼 Talent AI
+
+| | |
+| --- | --- |
+| **EvidenceMatch** | Matches CVs to a role on evidence alone — every claim must quote the CV word for word, and code checks that it does |
+| **Sub-50 ms matching** | Embedding-based candidate matching with explainable results and no LLM in the loop |
+| **AI interviewers** | Real-time voice interviews, SMS and phone screening agents, and video-interview analysis of expression, tone and speech |
+| **Recruitment toolkit** | CV parsing and abnormality detection, job descriptions, offer letters, SOW-to-milestone planning, unbiased rejection statements and bias detection |
+
+### 🛠️ Tools for builders
+
+| | |
+| --- | --- |
+| **Codesmith** | A self-hosted, Cursor-style coding assistant: talk to your codebase, then let the agent build — every edit a reviewable diff, every command approval-gated |
+| **NightNest** | A native iPhone and iPad app of calm, personal bedtime stories for children aged 3 to 10 |
+
 ## 🏛️ Ventures
 
 - **[3S Holding OÜ](https://3sholding.com)** — AI boutique delivering agentic AI, GenAI, computer vision and NLP for HealthTech, DefenseTech, eCommerce, HRTech, Retail, SecTech and FinTech
