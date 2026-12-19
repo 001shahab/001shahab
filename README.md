@@ -261,7 +261,7 @@ Machine learning · deep learning · GenAI and agents · image processing · eXp
 ---
 
 <!-- QUOTE:START -->
-> *"Your life does not get better by chance, it gets better by change."*
+> *"Don't wish it were easier, wish you were better."*
 >
 > — **Jim Rohn**
 <!-- QUOTE:END -->
