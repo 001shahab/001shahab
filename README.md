@@ -261,7 +261,7 @@ Machine learning · deep learning · GenAI and agents · image processing · eXp
 ---
 
 <!-- QUOTE:START -->
-> *"Focusing is about saying no."*
+> *"Deciding what not to do is as important as deciding what to do."*
 >
 > — **Steve Jobs**
 <!-- QUOTE:END -->
