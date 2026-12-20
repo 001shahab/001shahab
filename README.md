@@ -261,7 +261,7 @@ Machine learning · deep learning · GenAI and agents · image processing · eXp
 ---
 
 <!-- QUOTE:START -->
-> *"Deciding what not to do is as important as deciding what to do."*
+> *"Quality is more important than quantity. One home run is much better than two doubles."*
 >
 > — **Steve Jobs**
 <!-- QUOTE:END -->
