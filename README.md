@@ -261,7 +261,7 @@ Machine learning · deep learning · GenAI and agents · image processing · eXp
 ---
 
 <!-- QUOTE:START -->
-> *"It doesn't make sense to hire smart people and then tell them what to do. We hire smart people so they can tell us what to do."*
+> *"The first principle is that you must not fool yourself — and you are the easiest person to fool."*
 >
-> — **Steve Jobs**
+> — **Richard Feynman**
 <!-- QUOTE:END -->
