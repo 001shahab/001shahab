@@ -261,7 +261,7 @@ Machine learning · deep learning · GenAI and agents · image processing · eXp
 ---
 
 <!-- QUOTE:START -->
-> *"The first principle is that you must not fool yourself — and you are the easiest person to fool."*
+> *"You are the average of the five people you spend the most time with."*
 >
-> — **Richard Feynman**
+> — **Jim Rohn**
 <!-- QUOTE:END -->
