@@ -261,7 +261,7 @@ Machine learning · deep learning · GenAI and agents · image processing · eXp
 ---
 
 <!-- QUOTE:START -->
-> *"Days are expensive. When you spend a day, you have one less day to spend. So make sure you spend each one wisely."*
+> *"The first principle is that you must not fool yourself — and you are the easiest person to fool."*
 >
-> — **Jim Rohn**
+> — **Richard Feynman**
 <!-- QUOTE:END -->
