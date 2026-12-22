@@ -261,7 +261,7 @@ Machine learning · deep learning · GenAI and agents · image processing · eXp
 ---
 
 <!-- QUOTE:START -->
-> *"Time is more valuable than money. You can get more money, but you cannot get more time."*
+> *"Days are expensive. When you spend a day, you have one less day to spend. So make sure you spend each one wisely."*
 >
 > — **Jim Rohn**
 <!-- QUOTE:END -->
