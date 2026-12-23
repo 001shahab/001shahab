@@ -261,7 +261,7 @@ Machine learning · deep learning · GenAI and agents · image processing · eXp
 ---
 
 <!-- QUOTE:START -->
-> *"I want to put a ding in the universe."*
+> *"Going to bed at night saying we've done something wonderful — that's what matters to me."*
 >
 > — **Steve Jobs**
 <!-- QUOTE:END -->
