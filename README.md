@@ -261,7 +261,7 @@ Machine learning · deep learning · GenAI and agents · image processing · eXp
 ---
 
 <!-- QUOTE:START -->
-> *"You are the average of the five people you spend the most time with."*
+> *"If you really want to do something, you'll find a way. If you don't, you'll find an excuse."*
 >
 > — **Jim Rohn**
 <!-- QUOTE:END -->
