@@ -261,7 +261,7 @@ Machine learning · deep learning · GenAI and agents · image processing · eXp
 ---
 
 <!-- QUOTE:START -->
-> *"The best way to predict the future is to invent it."*
+> *"Stay hungry. Stay foolish."*
 >
-> — **Alan Kay**
+> — **Steve Jobs**
 <!-- QUOTE:END -->
