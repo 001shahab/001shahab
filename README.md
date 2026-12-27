@@ -261,7 +261,7 @@ Machine learning · deep learning · GenAI and agents · image processing · eXp
 ---
 
 <!-- QUOTE:START -->
-> *"Discipline is the bridge between goals and accomplishment."*
+> *"Success is doing ordinary things extraordinarily well."*
 >
 > — **Jim Rohn**
 <!-- QUOTE:END -->
