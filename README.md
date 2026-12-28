@@ -261,7 +261,7 @@ Machine learning · deep learning · GenAI and agents · image processing · eXp
 ---
 
 <!-- QUOTE:START -->
-> *"Nothing in life is to be feared, it is only to be understood."*
+> *"Going to bed at night saying we've done something wonderful — that's what matters to me."*
 >
-> — **Marie Curie**
+> — **Steve Jobs**
 <!-- QUOTE:END -->
