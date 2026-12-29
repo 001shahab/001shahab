@@ -261,7 +261,7 @@ Machine learning · deep learning · GenAI and agents · image processing · eXp
 ---
 
 <!-- QUOTE:START -->
-> *"Going to bed at night saying we've done something wonderful — that's what matters to me."*
+> *"I have not failed. I've just found 10,000 ways that won't work."*
 >
-> — **Steve Jobs**
+> — **Thomas Edison**
 <!-- QUOTE:END -->
