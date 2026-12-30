@@ -261,7 +261,7 @@ Machine learning · deep learning · GenAI and agents · image processing · eXp
 ---
 
 <!-- QUOTE:START -->
-> *"Your life does not get better by chance, it gets better by change."*
+> *"We must all suffer one of two things: the pain of discipline or the pain of regret."*
 >
 > — **Jim Rohn**
 <!-- QUOTE:END -->
