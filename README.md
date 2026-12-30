@@ -261,7 +261,7 @@ Machine learning · deep learning · GenAI and agents · image processing · eXp
 ---
 
 <!-- QUOTE:START -->
-> *"The few who do are the envy of the many who only watch."*
+> *"If you really want to do something, you'll find a way. If you don't, you'll find an excuse."*
 >
 > — **Jim Rohn**
 <!-- QUOTE:END -->
